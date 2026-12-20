@@ -204,6 +204,9 @@ export default function Home() {
     record(read("stats", fresh));
     const saved = restore(JSON.stringify(read("round", null)));
     if (saved) {
+      // Rebase bundled artwork when restoring a round from an older Pages URL.
+      const image = saved.photo.src.match(/(?:^|\/)([0-5])\.webp$/);
+      if (image) saved.photo = sample(Number(image[1]));
       set(saved);
       select(saved.photo);
       size(saved.n);

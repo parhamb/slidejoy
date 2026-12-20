@@ -1,12 +1,12 @@
 {
-  "name": "sliding-puzzle",
+  "name": "slidejoy",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",
     "start": "next start",
     "test": "node --experimental-strip-types --test tests/*.mjs",
-    "build:pages": "NEXT_PUBLIC_BASE_PATH=/sliding-puzzle next build --webpack && touch out/.nojekyll"
+    "build:pages": "NEXT_PUBLIC_BASE_PATH=/slidejoy next build --webpack && touch out/.nojekyll"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",

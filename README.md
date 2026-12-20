@@ -16,4 +16,4 @@ One active round, including a resized copy of any custom image, is saved in brow
 
 ## GitHub Pages
 
-Run `npm run build:pages` on Linux or macOS. Publish the contents of `out/`, including `.nojekyll`, at the root of the `gh-pages` branch. The build targets `/sliding-puzzle/`. Normal development and production builds still use the site root.
+Run `npm run build:pages` on Linux or macOS. Publish the contents of `out/`, including `.nojekyll`, at the root of the `gh-pages` branch. The build targets `/slidejoy/`. Normal development and production builds still use the site root.
