@@ -1,4 +1,4 @@
-:HL["/sliding-puzzle/_next/static/css/05fb70d8bd664c4d.css","style"]
+:HL["/slidejoy/_next/static/css/28358e66340836f0.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"pkw1-nSVySxh76IfGBE7s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"74nb6Uug5OGuvSwtTvt9D","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
