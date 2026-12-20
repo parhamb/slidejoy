@@ -44,7 +44,10 @@ const gallery = [
   "Abstract",
   "Patterns",
 ];
-const sample = (i: number) => ({ src: "/" + i + ".webp", ratio: 1 });
+const sample = (i: number) => ({
+  src: (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/" + i + ".webp",
+  ratio: 1,
+});
 const initial = [0, 1, 2, 3, 4, 5, 6, 8, 7];
 const summary = (g: Game) => levels[g.level] + " · " + g.n + " × " + g.n;
 type RecordEntry = { seconds: number; moves: number; label: string };
@@ -511,7 +514,9 @@ export default function Home() {
                     slide(initial);
                   }}
                 >
-                  <span style={{ backgroundImage: "url(/" + i + ".webp)" }}>
+                  <span
+                    style={{ backgroundImage: "url(" + sample(i).src + ")" }}
+                  >
                     {photo.src === sample(i).src && <Check />}
                   </span>
                   {name}
